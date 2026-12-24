@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Logs</string>
+    <string name="notification_channel_name">Activity Logging</string>
+    <string name="notification_channel_desc">Persistent visible indicator shown while Logs is actively recording device events locally.</string>
+    <string name="notification_title">Logs is recording</string>
+    <string name="notification_text">Local device activity journal is active.</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>
